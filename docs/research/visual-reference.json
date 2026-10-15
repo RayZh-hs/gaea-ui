@@ -1,0 +1,45 @@
+{
+  "artifact_version": "2.3.1.0",
+  "artifact_styles": "gaea-visual-spec.md",
+  "screenshot_sources": [
+    {
+      "url": "https://docs.gaea.app/.data/ui/index/complete-ui.webp",
+      "local_ignored_path": ".local/reference/gaea-complete.webp",
+      "version_shown": "2.2.7.0 Dev",
+      "width": 3840,
+      "height": 2088,
+      "scope": "reference geometry and appearance; earlier than inspected artifact",
+      "sha256": "e2360a13a8f1733714988df36f21aa41824f252f19a4c587887dc0032b473da6"
+    },
+    {
+      "url": "https://docs.gaea.app/.data/ui/index/main-ui-annotated.webp",
+      "local_ignored_path": ".local/reference/gaea-annotated.webp",
+      "version_shown": "2.2.9.0 Enterprise",
+      "scope": "annotated dock layout and compact node appearance",
+      "width": 1921,
+      "height": 1080,
+      "sha256": "1f4d1391d5246e0b0c27608bd66b623beaafb6ff058361162e1c00a25b2aaeaf"
+    },
+    {
+      "url": "https://docs.gaea.app/.data/shared/ui/gaea-untitled.webp",
+      "local_ignored_path": ".local/reference/gaea-search.webp",
+      "scope": "search popup appearance; capture scale not established",
+      "width": 724,
+      "height": 753,
+      "sha256": "fa1c9ffe6b5dc35158b42336b978f4dbe9c936b2c9b314cf6b1b63539ae78fc5"
+    }
+  ],
+  "comparison_policy": "Compare native snapshots at the same physical dimensions and UI scale. Report each region independently. Exact resource token agreement does not establish equal rendered pixels or complete behavior. Terrain algorithms are independently implemented.",
+  "comparison_capture": {
+    "logical_size": [
+      2048,
+      1113.6
+    ],
+    "pixels_per_point": 1.875,
+    "physical_size": [
+      3840,
+      2088
+    ],
+    "scope": "Explicit calibration to the public capture. Its original OS DPI/interface scale/graph zoom remain unknown."
+  }
+}

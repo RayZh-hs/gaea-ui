@@ -1,0 +1,35 @@
+[workspace]
+resolver = "3"
+members = ["crates/gaea-ui", "demos/terrain/core", "demos/terrain/ui", "demos/terrain/app"]
+default-members = ["demos/terrain/app"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+rust-version = "1.95"
+
+[workspace.dependencies]
+gaea-core = { package = "gaea-terrain-core", path = "demos/terrain/core" }
+gaea-ui = { path = "crates/gaea-ui" }
+gaea-demo = { package = "gaea-terrain-demo", path = "demos/terrain/ui" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+egui = { version = "0.36.2", features = ["serde"] }
+eframe = { version = "0.36.2", default-features = false, features = ["default_fonts", "wgpu", "x11", "wayland", "accesskit"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+rfd = "0.17"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.release]
+lto = "thin"
+codegen-units = 1

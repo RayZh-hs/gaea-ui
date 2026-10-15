@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.local/
+test-results/
+playwright-report/
+*.tsbuildinfo
+.env*
+/target/
+*.gns.json

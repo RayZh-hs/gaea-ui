@@ -1,0 +1,11 @@
+[package]
+name = "gaea-terrain-core"
+version = "0.1.0"
+edition = "2021"
+description = "Platform-independent graph commands and terrain evaluation for Gaea Node System"
+license = "MIT"
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
